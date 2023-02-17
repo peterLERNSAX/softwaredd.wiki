@@ -5,6 +5,7 @@
 - [Installation](#installation)
 - [Funktionsweise](#funktionsweise)
 - [Konventionen](#konventionen)
+- [Dokumentation](#dokumentation)
 
 ## Installation
 
@@ -18,3 +19,5 @@
 ## Konventionen
 
 - [Python](Python)
+
+## Dokumentation
