@@ -1,1 +1,1 @@
-[Hoch](Home/#Wiki)
+[Home](Home)
