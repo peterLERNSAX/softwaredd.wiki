@@ -1,8 +1,8 @@
 ## Installation
 
-[Virtual Environment](Grundlagen-Virtual-Environment)
+[Virtual Environment](Virtual-Environment-Grundlagen)
 
-[Django](Grundlagen-Django)
+[Django](Django-Grundlagen)
 
 ## Konventionen
 
