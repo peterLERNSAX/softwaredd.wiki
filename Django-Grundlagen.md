@@ -21,4 +21,14 @@ python manage.py migrate
 ```bash
 python manage.py runserver
 ```
+
+- Webserver mit anderem Port Starten
+
+```bash
+python manage.py runserver 7000
+```
 - zum abbrechen `strg + c`
+- Superuser erstellen
+```bash
+python manage.py createsuperuser
+```
