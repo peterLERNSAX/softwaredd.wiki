@@ -15,6 +15,8 @@
 ## Funktionsweise
 
 - [Django](Django-Grundlagen)
+- [FastAPI](FastAPI-Grundlagen)
+- [SQL-Alchemy](SQL-ALchemy-Grundlagen)
 
 ## Konventionen
 
