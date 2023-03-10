@@ -8,6 +8,14 @@
 
 [Django](Django-Grundlagen)
 
+## Funktionsweise
+
+[Django](Django-Grundlagen)
+
+[FastAPI](FastAPI-Grundlagen)
+
+[SQL-Alchemy](SQL-Alchemy-Grundlagen)
+
 ## Konventionen
 
 [Python](Python)
