@@ -23,6 +23,6 @@
 ## Dokumentation
 
 - [Webserver](Dokumentation-Webserver)
-- [Webserver Backend](Backend)
-- [API]
+- [Webserver Backend](Dokumentation-Backend)
+- [API](API)
 - [Datenbank Backend]
